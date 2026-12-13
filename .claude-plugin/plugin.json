@@ -1,0 +1,12 @@
+{
+  "name": "locked-down-security",
+  "description": "Keep sites and apps locked down with Claude security skills for hardening, security headers, WordPress and app security and fixing scanner findings.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/locked-down-security-claude-skills",
+  "repository": "https://github.com/threadali/locked-down-security-claude-skills",
+  "license": "MIT"
+}
