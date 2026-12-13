@@ -1,6 +1,6 @@
-# Locked Down · Claude Security Skills
+# Locked Down · Claude Security Skills and Agents
 
-Keep sites and apps locked down with Claude security skills for hardening, security headers, WordPress and app security and fixing scanner findings.
+Keep sites and apps locked down with Claude security skills and agents for hardening, security headers, WordPress and app security and fixing scanner findings.
 
 Work in progress. Not ready to install yet.
 

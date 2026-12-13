@@ -1,6 +1,6 @@
 {
   "name": "locked-down-security",
-  "description": "Keep sites and apps locked down with Claude security skills for hardening, security headers, WordPress and app security and fixing scanner findings.",
+  "description": "Keep sites and apps locked down with Claude security skills and agents for hardening, security headers, WordPress and app security and fixing scanner findings.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",
