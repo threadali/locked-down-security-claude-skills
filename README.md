@@ -134,7 +134,7 @@ Seven Claude Code subagents that work like a small security practice. Talk to th
 | Agent | Talk to it when |
 |---|---|
 | `security-lead` | You want a site or an app checked and fixed and one plan back |
-| `security-auditor` | You want to know what is wrong and how bad, before anyone changes anything. It cannot edit files |
+| `security-auditor` | You want to know what is wrong and how bad, before anyone changes anything. It has no edit tools and is told to change nothing |
 | `hardening-engineer` | Headers, HTTPS, CORS, the server, rate limits or backups need setting up |
 | `application-security-engineer` | The hole is in the code. Login, access control, injection, XSS, uploads, an API or an AI feature |
 | `wordpress-security-specialist` | The site is WordPress and needs hardening, cleaning or a plugin review |
