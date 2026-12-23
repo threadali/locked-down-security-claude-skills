@@ -65,10 +65,11 @@ subprocess.run(["convert", safe_path, "out.png"], check=True)
 ```js
 // hole
 exec(`git log ${branch}`);
-// fixed
-execFile("git", ["log", "--", branch]);
+// fixed, no shell, the name checked first and never starting with a dash
+if (!/^[A-Za-z0-9][A-Za-z0-9._\/-]*$/.test(branch)) throw new Error("bad branch name");
+execFile("git", ["log", branch, "--"], callback);
 ```
-Best is no command at all. Use a library for images, archives and PDFs. If a command must run, pass arguments as a list with no shell, put `--` before user values so they cannot be read as options, and allow list what the value may be.
+Best is no command at all. Use a library for images, archives and PDFs. If a command must run, pass arguments as a list with no shell, put `--` before file names from users so they cannot be read as options, and allow list what the value may be. Git reads anything after `--` as a file path, so a branch name goes before it and the check has to refuse a leading dash.
 
 ## Path traversal
 ```python
