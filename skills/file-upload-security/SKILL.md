@@ -73,7 +73,9 @@ location ^~ /uploads/ {
 ```
 ```apache
 # .htaccess inside the uploads folder
-php_flag engine off
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
 <FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
     Require all denied
 </FilesMatch>
