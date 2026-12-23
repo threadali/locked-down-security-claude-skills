@@ -20,7 +20,7 @@
     "should_trigger": [
       "secure my file upload form",
       "how do I validate uploaded images",
-      "someone uploaded a php file to my uploads folder",
+      "stop users from uploading php files through my upload form",
       "unrestricted file upload vulnerability fix",
       "is it safe to let users upload svg files"
     ],

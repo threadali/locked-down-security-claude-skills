@@ -1,6 +1,6 @@
 ---
 name: authentication-security
-description: Login, signup and password reset built or reviewed so accounts cannot be taken over. Covers password hashing with argon2id or bcrypt, password rules, two factor login and passkeys, reset and email change flows, user enumeration, JWT and OAuth mistakes. Use when building or reviewing a login system, when asked how to store passwords, add 2FA or MFA, build a forgot password flow, validate a JWT, or when an audit reports weak authentication, user enumeration or account takeover risk.
+description: Login, signup and password reset built or reviewed so accounts cannot be taken over. Covers password hashing with argon2id or bcrypt, password rules, two factor login and passkeys, reset and email change flows, user enumeration, JWT and OAuth mistakes. Use when building or reviewing a login system, when asked how to store passwords, add 2FA or MFA, build a forgot password flow, verify a JWT signature, or when an audit reports weak authentication, user enumeration or account takeover risk.
 metadata:
   version: 1.0.0
 ---

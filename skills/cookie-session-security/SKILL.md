@@ -1,6 +1,6 @@
 ---
 name: cookie-session-security
-description: Session and cookie security so a login cannot be stolen, fixed or replayed. Sets Secure, HttpOnly and SameSite correctly, renews the session at login, ends it properly at logout and on timeout, and protects against CSRF. Use when a scan reports a cookie without Secure, HttpOnly or SameSite, when building or reviewing login sessions, when asked about session fixation, session hijacking, CSRF tokens, the __Host- prefix, or whether to keep a token in a cookie or in localStorage.
+description: Session and cookie security so a login cannot be stolen, fixed or replayed, including whether a login token belongs in a cookie or in localStorage. Sets Secure, HttpOnly and SameSite correctly, renews the session at login, ends it properly at logout and on timeout, and protects against CSRF. Use when a scan reports a cookie without Secure, HttpOnly or SameSite, when building or reviewing login sessions, when asked about session fixation, session hijacking, CSRF tokens, the __Host- prefix, or whether to keep a token in a cookie or in localStorage.
 metadata:
   version: 1.0.0
 ---

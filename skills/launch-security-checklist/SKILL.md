@@ -1,6 +1,6 @@
 ---
 name: launch-security-checklist
-description: Pre launch security checklist for a website or web app that catches what gets new sites hacked in their first month. Goes through transport, headers, secrets, debug settings, accounts, access control, forms and uploads, dependencies, backups, monitoring and legal basics, and returns a go or no go with the blockers named. Use when a site, app, store or API is about to go live or a redesign or migration is about to be switched over, when asked for a security checklist, a go live security review or production readiness check, or when taking over a site built by someone else.
+description: Pre launch security checklist for a website or web app that catches what gets new sites hacked in their first month. Goes through transport, headers, secrets, debug settings, accounts, access control, forms and uploads, dependencies, backups, monitoring and legal basics, and returns a go or no go with the blockers named. Use when a site, app, store or API is about to go live or a redesign or migration is about to be switched over, when asked for a security checklist, a go live security review or a production readiness check.
 metadata:
   version: 1.0.0
 ---

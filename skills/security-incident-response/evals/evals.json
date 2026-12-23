@@ -21,7 +21,7 @@
     "should_trigger": [
       "we got hacked, what do we do",
       "our database was breached",
-      "someone leaked our api key and used it",
+      "we found logins we cannot explain and customer data copied from our server",
       "write an incident response plan for a security breach",
       "ransomware on our server, first steps"
     ],

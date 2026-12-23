@@ -1,6 +1,6 @@
 ---
 name: website-security-audit
-description: Website security audit from the outside that tells a site owner what an attacker can see today and what to fix first. Checks HTTPS, security headers, cookies, exposed files such as .git and .env, CORS, error pages and security.txt with a script that sends only ordinary requests, then ranks the findings by real risk. Use when asked to audit or check the security of a website, run a security check before launch, find out if a site is secure or vulnerable, or review a live site you own for security holes.
+description: Website security audit from the outside that tells a site owner what an attacker can see today and what to fix first. Checks HTTPS, security headers, cookies, exposed files such as .git and .env, CORS, error pages and security.txt with a script that sends only ordinary requests, then ranks the findings by real risk. Use when asked to audit or check the security of a live website, scan a site for exposed files and weak headers, find out if a site is secure or vulnerable, or review a site you own or just took over for security holes.
 metadata:
   version: 1.0.0
 ---

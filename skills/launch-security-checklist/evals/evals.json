@@ -22,7 +22,7 @@
       "pre launch security review for our web app",
       "is our site ready for production from a security view",
       "go live security checks for a new store",
-      "I am taking over a site someone else built, what should I check for security"
+      "production readiness security review before we switch the new site over"
     ],
     "should_not_trigger": [
       "seo checklist before launch",

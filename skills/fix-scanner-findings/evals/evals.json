@@ -21,7 +21,7 @@
       "here is my owasp zap report, what should I fix",
       "nessus scan found 40 vulnerabilities, which matter",
       "help me clear the findings from our penetration test report",
-      "securityheaders.com gave my site an F and mozilla observatory lists 9 issues, sort them out",
+      "qualys scan report lists 25 findings, which ones are false positives",
       "wordfence scan results, which of these are real"
     ],
     "should_not_trigger": [

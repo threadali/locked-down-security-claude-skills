@@ -20,7 +20,7 @@
     "should_trigger": [
       "audit the security of my website",
       "is my site secure, can you check example.com",
-      "run a security check on our site before launch",
+      "scan my live site for exposed files and weak headers",
       "check if my website is vulnerable to hackers",
       "do a website security audit from the outside"
     ],
