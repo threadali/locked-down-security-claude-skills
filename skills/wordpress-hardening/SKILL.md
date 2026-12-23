@@ -94,6 +94,8 @@ Apache, in the root `.htaccess` above the WordPress block.
 <FilesMatch "^(wp-config\.php|readme\.html|license\.txt|.*\.(bak|save|sql|log|swp))$">
     Require all denied
 </FilesMatch>
+# matches the whole path, so files inside .git are covered too
+RedirectMatch 404 "/\.(?!well-known)"
 Options -Indexes
 ```
 And a `.htaccess` inside `wp-content/uploads`.
@@ -121,7 +123,7 @@ add_filter( 'rest_endpoints', function ( $endpoints ) {
 } );
 add_action( 'template_redirect', function () {
     if ( is_author() && ! is_user_logged_in() && isset( $_GET['author'] ) ) { wp_safe_redirect( home_url(), 301 ); exit; }
-} );
+}, 1 ); // runs before the WordPress redirect that reveals the login name
 remove_action( 'wp_head', 'wp_generator' );
 ```
 
