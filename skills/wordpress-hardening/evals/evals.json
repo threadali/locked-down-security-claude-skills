@@ -1,0 +1,34 @@
+{
+  "skill_name": "wordpress-hardening",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you harden my WooCommerce site? It's on shared hosting, 34 plugins, 6 admin users, and Wordfence keeps reporting login attempts on wp-login.php and xmlrpc.php.",
+      "expected_output": "A backup first, a hack check, updates and plugin cleanup, admin cleanup with two factor, login limits, xmlrpc blocked, wp-config settings, uploads without PHP, and the outside check before and after.",
+      "assertions": [
+        "Starts with a backup and asks whether there are signs the site is already hacked",
+        "Puts updates and removing unused or abandoned plugins first",
+        "Reduces admin accounts and requires two factor login for admins",
+        "Limits login attempts and blocks xmlrpc.php unless needed",
+        "Sets wp-config values such as DISALLOW_FILE_EDIT and blocks PHP in uploads",
+        "Says deleting plugins or users needs the owner's confirmation, or tests on staging for a shop",
+        "Mentions wp_check.py or WP-CLI checks"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "harden my wordpress site",
+      "wordpress security checklist",
+      "stop brute force on wp-login",
+      "disable xmlrpc in wordpress",
+      "secure my woocommerce store"
+    ],
+    "should_not_trigger": [
+      "my wordpress site was hacked and redirects to spam",
+      "speed up my wordpress site",
+      "review my custom plugin code for vulnerabilities"
+    ]
+  }
+}

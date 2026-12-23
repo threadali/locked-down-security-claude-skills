@@ -1,0 +1,33 @@
+{
+  "skill_name": "threat-model",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are adding a feature where customers upload a CSV of contacts and we send each contact an invite email. Can you threat model it before we build?",
+      "expected_output": "A data flow with trust boundaries, STRIDE per boundary, abuse cases such as invite spam, a ranked table and a decision plus testable requirement for each high threat.",
+      "assertions": [
+        "Describes the data flow and names trust boundaries such as the upload and the outgoing email",
+        "Walks the STRIDE categories or names threats across spoofing, tampering, disclosure, denial of service and privilege",
+        "Includes an abuse case such as using invites to send spam",
+        "Ranks threats by likelihood and impact",
+        "Gives a decision and a concrete requirement or test for each high threat",
+        "Mentions limits such as file size, row count or rate limits"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "threat model this feature before we build it",
+      "what could go wrong with this design from a security view",
+      "do a security design review of our checkout flow",
+      "run stride on this architecture",
+      "list abuse cases for our referral program"
+    ],
+    "should_not_trigger": [
+      "review this code for vulnerabilities",
+      "write a project risk register for the launch",
+      "our site was hacked, what now"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "injection-prevention",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A scanner flagged this PHP line as SQL injection. How do I fix it and what else should I look for?  $rows = $db->query(\"SELECT * FROM products WHERE category = '\" . $_GET['cat'] . \"' ORDER BY \" . $_GET['sort']);",
+      "expected_output": "A prepared statement for the value, an allow list for the ORDER BY column, a sweep for other sinks, least privilege for the database user and a test.",
+      "assertions": [
+        "Uses a prepared statement or bound parameter for the category value",
+        "Explains that ORDER BY cannot be bound and maps the sort value from an allow list",
+        "Says to search the codebase for other queries built from strings",
+        "Mentions hiding database errors from users or least privilege for the database user",
+        "Adds a test with an attack string",
+        "Does not rely on escaping or a deny list of characters as the fix"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "fix this sql injection",
+      "is this query safe from injection",
+      "prevent command injection when calling a shell command",
+      "how do I stop path traversal in a file download",
+      "protect my link preview feature against ssrf"
+    ],
+    "should_not_trigger": [
+      "fix xss in my comment form",
+      "my sql query is slow",
+      "stop prompt injection in my chatbot"
+    ]
+  }
+}

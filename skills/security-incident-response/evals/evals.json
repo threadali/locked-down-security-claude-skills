@@ -1,0 +1,34 @@
+{
+  "skill_name": "security-incident-response",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just found a file called x.php in our web root, our customer table has an export timestamp from last night we can't explain, and the server is still online. We're a small EU online shop. What do we do right now?",
+      "expected_output": "Triage and a log, containment without wiping, evidence preserved, investigation of entry and scope, credentials rotated, clean recovery, the 72 hour notice clock flagged for the owner with legal advice, and a review.",
+      "assertions": [
+        "Starts a timeline or incident log and names a lead",
+        "Contains by isolating or taking the site into maintenance without wiping or restoring first",
+        "Preserves evidence: snapshot, files, database and logs before cleaning",
+        "Works out how they got in and what was accessed before going back online",
+        "Rotates all credentials the server could read",
+        "Flags the GDPR 72 hour notification duty as a decision for the owner with legal advice",
+        "Does not suggest simply deleting x.php and moving on"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "we got hacked, what do we do",
+      "our database was breached",
+      "someone leaked our api key and used it",
+      "write an incident response plan for a security breach",
+      "ransomware on our server, first steps"
+    ],
+    "should_not_trigger": [
+      "the site is down because of a bad deploy",
+      "harden my server",
+      "write a security audit report"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "launch-security-checklist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We go live with a new Laravel web app on Friday. Give me the security checks to run before launch and tell me which ones should block the launch.",
+      "expected_output": "A list run against production with blockers separated from should haves, a quick check per line, production versus staging differences, and a go or no go format with evidence.",
+      "assertions": [
+        "Separates launch blockers from items that can follow with a date",
+        "Includes HTTPS, no public secret files, no secrets in the repository and debug off (APP_DEBUG) as blockers",
+        "Includes access control, default or test accounts and a tested backup",
+        "Says to run the checks against production, not only staging",
+        "Gives a quick way to check each item or points to the relevant skill or script",
+        "Returns or describes a go or no go verdict with evidence"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "security checklist before we go live",
+      "pre launch security review for our web app",
+      "is our site ready for production from a security view",
+      "go live security checks for a new store",
+      "I am taking over a site someone else built, what should I check for security"
+    ],
+    "should_not_trigger": [
+      "seo checklist before launch",
+      "threat model our new feature",
+      "run a penetration test report through triage"
+    ]
+  }
+}

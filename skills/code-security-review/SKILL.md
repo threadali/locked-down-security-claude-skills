@@ -32,7 +32,7 @@ HIGH   Injection (1). SQL built from text. Check that no user input reaches it a
 MEDIUM File access (1). File path from request data. Check for ../ and keep it inside one folder
          app.py:13  return send_file("/srv/invoices/" + request.args["file"])
 
-15 lead(s), 7 high. Leads are lines to read, not proven holes. No lead for a file does not mean it is safe.
+14 lead(s), 6 high. Leads are lines to read, not proven holes. No lead for a file does not mean it is safe.
 ```
 A lead is a line to read. It becomes a finding only when you can show input reaching it.
 

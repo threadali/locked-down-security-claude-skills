@@ -1,0 +1,33 @@
+{
+  "skill_name": "secrets-scan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I accidentally committed our Stripe live secret key and pushed to a public GitHub repo an hour ago. I deleted the line and pushed again. Are we fine?",
+      "expected_output": "A clear no, with revoke and rotate first, a check of the provider logs, the key moved to the environment, a reasoned decision about history rewriting, a scan for other secrets and guards.",
+      "assertions": [
+        "Says deleting the line is not enough because the key remains in history and has likely been scraped",
+        "Says to revoke or roll the key at Stripe immediately, before anything else",
+        "Says to check Stripe logs for unexplained activity",
+        "Moves the key to an environment variable or secret manager with .env ignored by git",
+        "Explains that history rewriting does not replace rotation",
+        "Recommends scanning for other secrets, for example with secret_scan.py --history, and a pre commit or push protection guard"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "scan my repo for secrets",
+      "I pushed an api key to github by mistake",
+      "find hardcoded passwords in this project",
+      "is my .env file in git",
+      "how should I store api keys safely"
+    ],
+    "should_not_trigger": [
+      "npm audit shows vulnerabilities",
+      "scan my website for malware",
+      "generate a strong password for me"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "cookie-session-security",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A scan says our session cookie 'sid' lacks HttpOnly and SameSite. We use Express with express-session behind Nginx. What should the cookie look like and is there anything else to fix around sessions?",
+      "expected_output": "The cookie with Secure, HttpOnly and SameSite, the express-session settings with trust proxy, a new session id at login, timeouts, server side logout and CSRF cover, plus how to verify.",
+      "assertions": [
+        "Gives a cookie with Secure, HttpOnly and SameSite=Lax (or Strict) and explains each",
+        "Shows express-session cookie settings and mentions trust proxy behind Nginx",
+        "Says to regenerate the session id at login to prevent session fixation",
+        "Covers idle or absolute timeouts and destroying the session on the server at logout",
+        "Addresses CSRF protection beyond SameSite",
+        "Says to fix it where the cookie is created and gives a way to verify"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "cookie without secure flag finding",
+      "set httponly and samesite on my session cookie",
+      "how do I prevent session fixation",
+      "should I store the jwt in localstorage or a cookie",
+      "add csrf protection to my forms"
+    ],
+    "should_not_trigger": [
+      "build a cookie consent banner",
+      "how should I hash passwords",
+      "fix cors error with credentials"
+    ]
+  }
+}

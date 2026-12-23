@@ -1,0 +1,33 @@
+{
+  "skill_name": "authentication-security",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building login and forgot password for a Node app. Currently passwords are sha256 hashed, the reset link is /reset?email=...&token=<timestamp>, and login says 'user not found' for unknown emails. What should I change?",
+      "expected_output": "A move to argon2id or bcrypt with rehash on login, a random single use expiring reset token stored hashed, one generic failure message, limits, session renewal and tests.",
+      "assertions": [
+        "Replaces sha256 with argon2id or bcrypt and explains rehashing at next login",
+        "Requires a random, single use, short lived reset token stored hashed, not a timestamp",
+        "Removes user enumeration with one generic answer on login and reset",
+        "Adds rate limits on login and reset",
+        "Says to end other sessions after a password change or issue a new session id at login",
+        "Mentions two factor login, at least for admins"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "how should I store passwords",
+      "build a secure forgot password flow",
+      "add two factor authentication to my app",
+      "review my login system for security",
+      "how do I validate a jwt properly"
+    ],
+    "should_not_trigger": [
+      "set samesite on my session cookie",
+      "users can see other users' orders by changing the id",
+      "set up google analytics login tracking"
+    ]
+  }
+}

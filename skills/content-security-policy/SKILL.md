@@ -36,9 +36,9 @@ WARN  base-uri                   Missing. An injected base tag can point every r
 WARN  frame-ancestors            Missing, so the policy does not stop other sites from framing the page
       -> Add frame-ancestors 'self' (or 'none')
 
-1 fail, 4 warn, 3 info
+1 fail, 4 warn, 4 info
 ```
-The block is shortened by four lines.
+The block is shortened by five lines.
 
 ## Step 1. List what the page loads
 Open the main page types with the browser's network panel and write down, per type, every host. Scripts, styles, images, fonts, frames, connections made by script, and where forms post. Note every inline script and every `onclick` style attribute. This list is the policy.

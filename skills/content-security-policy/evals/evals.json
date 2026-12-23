@@ -1,0 +1,33 @@
+{
+  "skill_name": "content-security-policy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our site uses Google Tag Manager, YouTube embeds and some inline scripts. A pentest says our CSP with 'unsafe-inline' is useless. How do we get to a real policy without breaking the site?",
+      "expected_output": "An inventory of sources, a nonce based strict policy with strict-dynamic that keeps the tag manager working, page cleanup, a report only rollout and enforcement after review.",
+      "assertions": [
+        "Explains why 'unsafe-inline' in script-src defeats the policy",
+        "Recommends a per response nonce (or hashes) and explains strict-dynamic for the tag manager",
+        "Says inline event handler attributes must be replaced because a nonce cannot cover them",
+        "Rolls out in Content-Security-Policy-Report-Only first, then enforces",
+        "Includes object-src 'none', base-uri and frame-ancestors, and frame-src for YouTube",
+        "Mentions checking the policy, for example with csp_check.py"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "write a content security policy for my site",
+      "csp blocks my inline script, console says refused to execute",
+      "how do I remove unsafe-inline from my csp",
+      "set up csp nonces with strict-dynamic",
+      "scan says my content-security-policy is weak"
+    ],
+    "should_not_trigger": [
+      "add hsts and x-frame-options headers",
+      "fix a cors preflight error",
+      "sanitize user html to stop xss"
+    ]
+  }
+}

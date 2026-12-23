@@ -1,0 +1,51 @@
+{
+  "name": "locked-down-security",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude security skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "locked-down-security",
+      "source": "./",
+      "description": "Claude security skills and agents that find what is exposed on a site or in code and fix it. 27 skills and 7 agents for website security audits, OWASP Top 10 code review, security headers, Content-Security-Policy, HTTPS and TLS, WordPress hardening and malware cleanup, secrets scanning, dependency audits, API and LLM app security, and incident response. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/locked-down-security-claude-skills",
+      "license": "MIT",
+      "category": "security",
+      "keywords": [
+        "security",
+        "web security",
+        "claude skills",
+        "claude code",
+        "agent skills",
+        "subagents",
+        "security audit",
+        "owasp top 10",
+        "secure code review",
+        "security headers",
+        "content security policy",
+        "https",
+        "tls",
+        "cors",
+        "wordpress security",
+        "wordpress malware removal",
+        "secrets scanning",
+        "dependency audit",
+        "api security",
+        "prompt injection",
+        "llm security",
+        "server hardening",
+        "incident response",
+        "appsec"
+      ]
+    }
+  ]
+}

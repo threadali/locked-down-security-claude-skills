@@ -1,0 +1,33 @@
+{
+  "skill_name": "wordpress-plugin-security-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this plugin code for security:  add_action('wp_ajax_nopriv_save_settings','ss_save'); function ss_save(){ update_option($_POST['key'], $_POST['value']); echo 'Saved ' . $_POST['key']; die; }",
+      "expected_output": "Identification of an unauthenticated arbitrary option update that allows site takeover, plus missing nonce, sanitizing and escaping, with a rewritten handler.",
+      "assertions": [
+        "Flags that wp_ajax_nopriv makes the action reachable by anyone without login",
+        "Flags arbitrary option update as critical, for example changing default_role or users_can_register",
+        "Adds a capability check with current_user_can",
+        "Adds a nonce check such as check_ajax_referer",
+        "Allow lists the option names and sanitizes the value",
+        "Escapes the echoed output"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "review my wordpress plugin for security",
+      "is this plugin safe to install",
+      "check this theme's functions.php for vulnerabilities",
+      "add nonce and capability checks to my ajax handler",
+      "fix missing authorization vulnerability in my plugin"
+    ],
+    "should_not_trigger": [
+      "harden my wordpress site",
+      "build a wordpress plugin that adds a contact form",
+      "my wordpress site got hacked"
+    ]
+  }
+}

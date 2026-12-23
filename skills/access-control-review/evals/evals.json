@@ -1,0 +1,33 @@
+{
+  "skill_name": "access-control-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A customer emailed us saying that by changing the number in /account/invoices/1042 they could see another company's invoice. It's a Django app. How do I fix it and make sure there are no more like it?",
+      "expected_output": "The ownership check in the query returning 404, then a role and endpoint matrix, two account testing of every endpoint with ids, a shared scoped query pattern and tests that keep it fixed.",
+      "assertions": [
+        "Names it as broken access control or IDOR",
+        "Fixes the lookup by including the owner or tenant in the query and returning 404",
+        "Says to list every endpoint and test each with two accounts for the same flaw",
+        "Recommends a shared pattern such as scoped querysets or deny by default",
+        "Adds automated tests with the wrong user expecting refusal",
+        "Says random ids alone are not access control or that this may be a reportable data incident"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "check my app for idor",
+      "users can see other users' data by changing the id",
+      "review permissions and roles in my app",
+      "test for broken access control",
+      "make sure tenants cannot read each other's data"
+    ],
+    "should_not_trigger": [
+      "add two factor login",
+      "set file permissions on my server",
+      "add role based dashboards to the ui design"
+    ]
+  }
+}

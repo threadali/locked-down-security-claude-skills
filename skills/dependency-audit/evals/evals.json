@@ -1,0 +1,33 @@
+{
+  "skill_name": "dependency-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "npm audit shows 23 vulnerabilities (4 critical) in our Next.js app. Should I just run npm audit fix --force?",
+      "expected_output": "No to the blind forced fix, then production versus development, reachability, upgrades one at a time with tests, overrides for transitive packages and guards in CI.",
+      "assertions": [
+        "Advises against running npm audit fix --force blindly and says why",
+        "Separates production from development dependencies, for example with --omit=dev",
+        "Checks whether each vulnerable function is reachable before ranking",
+        "Upgrades one package at a time with tests, direct dependencies first",
+        "Uses overrides for a transitive package when the parent has no fix",
+        "Adds a guard such as lock file installs, CI audit or an update bot"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "npm audit shows vulnerabilities",
+      "check my dependencies for cves",
+      "dependabot alerts are piling up, what do I do",
+      "is this npm package safe to install",
+      "update vulnerable composer packages"
+    ],
+    "should_not_trigger": [
+      "scan my repo for api keys",
+      "upgrade react to the latest version for the new features",
+      "audit my site's backlinks"
+    ]
+  }
+}

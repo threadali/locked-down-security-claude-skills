@@ -1,0 +1,33 @@
+{
+  "skill_name": "xss-prevention",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our search page does document.getElementById('q').innerHTML = 'Results for ' + params.get('q') and the profile page shows the user's bio, which may contain basic formatting. A bug bounty report says both are XSS. Fix?",
+      "expected_output": "textContent for the search term, a sanitizer with an allow list for the bio, a sweep for other unsafe sinks, a second line policy and a marker test.",
+      "assertions": [
+        "Replaces innerHTML with textContent (or equivalent) for the search term",
+        "Uses a maintained sanitizer such as DOMPurify with an allow list for the rich text bio",
+        "Explains the difference between DOM, reflected and stored XSS, or names which each is",
+        "Says to search for other unsafe sinks such as innerHTML or dangerouslySetInnerHTML",
+        "Mentions a Content-Security-Policy or HttpOnly cookies as a second line only",
+        "Gives a test string and what the correct escaped result looks like"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "fix xss in my app",
+      "is dangerouslysetinnerhtml safe here",
+      "how do I safely render user comments with html",
+      "scanner found reflected cross site scripting",
+      "escape output in my php template"
+    ],
+    "should_not_trigger": [
+      "write a content security policy header",
+      "fix sql injection in this query",
+      "my html does not validate"
+    ]
+  }
+}

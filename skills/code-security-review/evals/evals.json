@@ -1,0 +1,33 @@
+{
+  "skill_name": "code-security-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Please do a security review of this Flask app before we release it. It has order lookup by customer name, invoice download by file name and a link preview feature.",
+      "expected_output": "A review that maps entry points, uses the code scan for leads, proves each finding with the path from input to sink, rates it and gives fixes with tests.",
+      "assertions": [
+        "Lists or asks for the entry points (routes) and who may call each",
+        "Runs or tells the user to run code_scan.py, or reports its output, and treats matches as leads to confirm",
+        "Checks access control or ownership on the order and invoice routes",
+        "Flags SQL built from input, the file path from the request (path traversal) and the URL fetch (SSRF) as things to verify",
+        "Gives each finding a level, file and line, and a fix using a safe API such as bound parameters",
+        "States what was not reviewed"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "do a security review of this codebase",
+      "review this pull request for vulnerabilities",
+      "check my code against the owasp top 10",
+      "secure code audit before we release",
+      "find security holes in this express app"
+    ],
+    "should_not_trigger": [
+      "review my code for readability and naming",
+      "scan the repo for leaked api keys",
+      "npm audit shows 14 vulnerabilities"
+    ]
+  }
+}

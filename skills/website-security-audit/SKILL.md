@@ -44,7 +44,7 @@ FAIL  CORS           The server trusts any origin and allows credentials, so ano
 
 0 pass, 4 warn, 10 fail, 3 info, 1 skipped
 ```
-The block above is shortened by seven lines. The full run is in the examples folder of the pack.
+The block above is shortened by seven lines. The full run, and the same site after the fixes, is in `docs/examples/leaky-site-before-and-after.md` of the pack.
 
 ## Then look by hand
 The script covers what one anonymous request can show. Add these, still with ordinary requests.

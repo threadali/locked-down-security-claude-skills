@@ -1,0 +1,33 @@
+{
+  "skill_name": "security-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have audit notes: public .env file (fixed today), session cookie without HttpOnly, no CSP, TLS 1.0 on. Write this up as a report for the client's managing director, who is not technical.",
+      "expected_output": "A one page summary with a plain verdict, a count by level and top risks in business terms, then one block per finding with evidence, fix, effort and check, and a not checked section.",
+      "assertions": [
+        "Opens with a verdict a non technical reader can understand",
+        "Explains each finding in plain words with the business effect, keeping the technical name secondary",
+        "Uses one consistent severity scale and ranks the public .env file highest",
+        "Gives a fix and an effort or time frame per finding",
+        "Includes what was not checked",
+        "Does not include secrets and does not claim the site is secure"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "write up these security findings for my client",
+      "turn this audit into a security report",
+      "summarise the vulnerabilities for our board in plain language",
+      "write a penetration test style report from these notes",
+      "explain these security results to a non technical manager"
+    ],
+    "should_not_trigger": [
+      "write a monthly seo report",
+      "audit my site for security issues",
+      "write an incident postmortem for last night's outage"
+    ]
+  }
+}

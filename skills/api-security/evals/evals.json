@@ -1,0 +1,33 @@
+{
+  "skill_name": "api-security",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're about to open our REST API to partners. It uses API keys in a query parameter, returns full user objects, and PATCH /users/{id} accepts any JSON field. Review the security.",
+      "expected_output": "Keys moved to a header and stored hashed with scopes, object level checks, response allow lists, a writable field allow list with schema validation, limits and tests per operation.",
+      "assertions": [
+        "Moves API keys from the query string to the Authorization header and stores them hashed or scoped",
+        "Flags PATCH accepting any field as mass assignment and requires an allow list or schema that forbids extra fields",
+        "Flags full user objects as over exposure and returns only named fields",
+        "Checks object level authorization on /users/{id}",
+        "Adds rate or resource limits",
+        "Suggests tests per operation with no credentials, wrong user and extra fields"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "secure my rest api",
+      "review our graphql api for security",
+      "check the api for bola",
+      "how should I design api keys",
+      "verify webhook signatures"
+    ],
+    "should_not_trigger": [
+      "design a rest api for a todo app",
+      "fix cors on my api",
+      "my api is slow, add caching"
+    ]
+  }
+}

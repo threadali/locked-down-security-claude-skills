@@ -1,0 +1,33 @@
+{
+  "skill_name": "security-headers",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "securityheaders.com gives our Nginx site an F. Which headers do I need and what exactly do I put in the config?",
+      "expected_output": "The header set with values, an Nginx block using always, a staged HSTS rollout, a pointer to building the content policy separately and a check with the script on several pages.",
+      "assertions": [
+        "Names HSTS, X-Content-Type-Options, a framing header, Referrer-Policy and Permissions-Policy with concrete values",
+        "Gives an Nginx add_header block that uses the always parameter",
+        "Says to roll out HSTS in steps or warns about includeSubDomains and preload",
+        "Says Content-Security-Policy needs its own build and a report only phase",
+        "Says to set headers in one layer and to verify the live response, for example with header_check.py or curl",
+        "Says to test the site in a browser after the change"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "add security headers to my site",
+      "securityheaders.com says I am missing headers",
+      "what should I set for strict-transport-security and x-frame-options",
+      "fix the missing referrer-policy and permissions-policy warnings",
+      "how do I get an A on mozilla observatory"
+    ],
+    "should_not_trigger": [
+      "set cache-control headers for my static files",
+      "fix the cors error in my console",
+      "write a content security policy with nonces for my app"
+    ]
+  }
+}

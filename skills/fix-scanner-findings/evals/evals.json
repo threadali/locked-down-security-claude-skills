@@ -1,0 +1,33 @@
+{
+  "skill_name": "fix-scanner-findings",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "OWASP ZAP gave me 63 alerts on our site: missing CSP on 41 pages, cookie without SameSite, X-Powered-By leak, a 'SQL injection' on /search?q= and jQuery 1.12 vulnerable. What do I actually need to fix?",
+      "expected_output": "A deduplicated table, a confirmation step per finding, a ranking for this site with the possible injection first, grouped fixes pointing to the right skills and written reasons for false alarms.",
+      "assertions": [
+        "Merges duplicates so the missing CSP on 41 pages is one finding",
+        "Says each finding must be confirmed before fixing, and how to confirm the reported SQL injection by reading the code or the parameter",
+        "Ranks the possible SQL injection above header and banner findings",
+        "Groups fixes by cause, for example one header block for the header findings",
+        "Says false alarms and accepted risks are written down with a reason",
+        "Recommends running the same scan again after the fixes"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "here is my owasp zap report, what should I fix",
+      "nessus scan found 40 vulnerabilities, which matter",
+      "help me clear the findings from our penetration test report",
+      "securityheaders.com gave my site an F and mozilla observatory lists 9 issues, sort them out",
+      "wordfence scan results, which of these are real"
+    ],
+    "should_not_trigger": [
+      "run a security audit of my site",
+      "lighthouse report shows 30 issues",
+      "write a threat model for our new feature"
+    ]
+  }
+}

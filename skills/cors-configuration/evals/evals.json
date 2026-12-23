@@ -1,0 +1,33 @@
+{
+  "skill_name": "cors-configuration",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "My React app on https://app.example.com calls https://api.example.com with cookies and the console says: blocked by CORS policy, the value of Access-Control-Allow-Origin must not be the wildcard when credentials mode is include. Someone suggested reflecting the Origin header. Is that ok?",
+      "expected_output": "An explanation that reflecting any origin with credentials lets any site read user data, an exact allow list with credentials and Vary Origin, preflight handling and curl checks.",
+      "assertions": [
+        "Says reflecting any Origin with credentials allowed is unsafe and why",
+        "Gives an exact allow list of origins compared as whole strings",
+        "Sets Access-Control-Allow-Credentials true with the specific origin, not the wildcard",
+        "Adds Vary: Origin",
+        "Covers the OPTIONS preflight with allowed methods and headers",
+        "Gives a way to verify with an allowed and a disallowed origin"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "blocked by cors policy error in the console",
+      "set up cors for my api",
+      "scanner says cors misconfiguration reflected origin",
+      "preflight request fails with no access-control-allow-origin",
+      "is access-control-allow-origin star safe"
+    ],
+    "should_not_trigger": [
+      "write a content security policy",
+      "add rate limiting to my api",
+      "my fetch call returns 401 unauthorized"
+    ]
+  }
+}

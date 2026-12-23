@@ -1,0 +1,34 @@
+{
+  "skill_name": "server-hardening",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just got a fresh Ubuntu VPS for a client site with Nginx and MySQL. What should I lock down before it goes live?",
+      "expected_output": "An ordered checklist with a lockout warning: updates, a sudo user, key only SSH with no root login, a default deny firewall, MySQL on localhost, fail2ban, permissions, Nginx deny rules, backups and an outside check.",
+      "assertions": [
+        "Warns to keep a second session open or take a snapshot before changing SSH or the firewall",
+        "Disables root login and password authentication for SSH in favour of keys",
+        "Sets a default deny firewall that allows only SSH and web ports",
+        "Says the database must listen on localhost or a private network only",
+        "Includes automatic security updates and fail2ban or equivalent",
+        "Blocks dotfiles and backup files in Nginx and hides the version",
+        "Mentions backups and checking the result from outside"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "harden my ubuntu server",
+      "secure a new vps before launch",
+      "lock down ssh on my server",
+      "nginx is showing its version and directory listing, fix it",
+      "what ports should be open on my web server"
+    ],
+    "should_not_trigger": [
+      "harden my wordpress site",
+      "my server is slow, tune nginx",
+      "set up a ci pipeline to deploy to my server"
+    ]
+  }
+}

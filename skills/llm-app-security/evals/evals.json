@@ -1,0 +1,33 @@
+{
+  "skill_name": "llm-app-security",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We built a support chatbot with RAG over our help docs and customer tickets. It can also call a tool that issues refunds. How do I make sure prompt injection can't cause damage?",
+      "expected_output": "The three lists, the refund tool behind a human confirmation and code level limits, retrieval filtered by the user's rights, output handling, limits and injection tests whose pass condition is that the action is impossible.",
+      "assertions": [
+        "States that prompt injection cannot be fully prevented and controls must limit what the model can do",
+        "Requires a human confirmation or hard code level limits on the refund tool",
+        "Filters retrieval by the current user's access rights so other customers' tickets are not returned",
+        "Puts access control in code rather than in the system prompt",
+        "Treats model output as untrusted, for example when rendering links or HTML",
+        "Proposes tests with planted instructions in documents or tickets"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "protect my chatbot against prompt injection",
+      "security review of our ai agent",
+      "is my rag system leaking data between users",
+      "how do I secure an mcp server tool",
+      "owasp top 10 for llm applications check"
+    ],
+    "should_not_trigger": [
+      "write a system prompt for a support bot",
+      "fix sql injection in my app",
+      "which llm is cheapest for summarising"
+    ]
+  }
+}

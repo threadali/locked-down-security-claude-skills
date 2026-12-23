@@ -1,0 +1,33 @@
+{
+  "skill_name": "https-and-tls",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Chrome shows 'Not secure' on some pages of our site even though we have a certificate, and an SSL test says TLS 1.0 is enabled. How do we fix both?",
+      "expected_output": "Mixed content as the likely cause of the warning with a way to find it, switching off TLS 1.0 and 1.1 in the server config, a redirect check, HSTS last and a renewal alarm.",
+      "assertions": [
+        "Identifies mixed content or pages still served over HTTP as the likely cause of Not secure",
+        "Shows how to restrict the server to TLS 1.2 and 1.3",
+        "Checks that HTTP redirects to HTTPS with a 301",
+        "Places HSTS after the redirect and mixed content are fixed",
+        "Mentions certificate renewal or an expiry alarm, or the tls_check.py script",
+        "Does not suggest disabling certificate checks"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "my site shows not secure in chrome",
+      "ssl certificate error on my domain",
+      "move my site from http to https",
+      "ssl labs says tls 1.0 is enabled, how do I turn it off",
+      "set up let's encrypt and auto renewal"
+    ],
+    "should_not_trigger": [
+      "my site is slow to load over https",
+      "add a content security policy",
+      "cookie is missing the secure flag"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "rate-limiting-and-bot-protection",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our login page gets about 40,000 failed attempts a day from thousands of different IPs and the signup form gets fake accounts. We are on Nginx behind Cloudflare with a Django app. What do we do?",
+      "expected_output": "Recognition of credential stuffing, per account plus per address limits, edge rules and app rules, cheap form spam steps before a CAPTCHA, the real client address behind the proxy and a log first rollout.",
+      "assertions": [
+        "Identifies many addresses with few attempts each as credential stuffing that per address limits alone will not stop",
+        "Recommends limits per account as well as per address, without a hard lock an attacker can abuse",
+        "Uses both the edge (Cloudflare or Nginx) and the app",
+        "Suggests cheap anti spam steps for signup such as a hidden field or invisible challenge before a visible CAPTCHA",
+        "Mentions two factor login or breached password checks",
+        "Warns to read the real client address correctly behind the proxy or to test for false blocks"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "brute force attack on my login page",
+      "add rate limiting to my api",
+      "my contact form is getting spam",
+      "bots are scraping my site, how do I block them",
+      "set up a waf rule to stop bad bots"
+    ],
+    "should_not_trigger": [
+      "my site is slow under load, do a load test",
+      "hash passwords with bcrypt",
+      "block ai crawlers in robots.txt for seo reasons"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "skill_name": "backup-and-recovery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our WordPress shop is backed up nightly by a plugin into wp-content/backups on the same server. Is that enough?",
+      "expected_output": "No, with the reasons, then recovery point and time, the 3-2-1 rule with an off site and locked copy, credentials the server cannot delete with, more frequent database backups for a shop, a restore test and alerts.",
+      "assertions": [
+        "Says a backup on the same server is not enough and why",
+        "Warns that backups under the web root can be downloaded or should be moved out",
+        "Asks for or sets how much data may be lost and how long recovery may take",
+        "Recommends an off site copy that the server's credentials cannot delete (3-2-1 or immutable)",
+        "Recommends more frequent database backups for a shop",
+        "Requires a real restore test on a separate system",
+        "Mentions alerts for failed backups or retention long enough to predate a hack"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "set up backups for my website",
+      "what is a good backup strategy",
+      "explain the 3-2-1 backup rule for my server",
+      "we have backups but never tested a restore",
+      "disaster recovery plan for our web app"
+    ],
+    "should_not_trigger": [
+      "restore my wordpress site, it was hacked",
+      "back up my phone photos",
+      "migrate my site to a new host"
+    ]
+  }
+}

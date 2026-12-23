@@ -38,7 +38,7 @@ WARN  Exposed files  /wp-content/uploads/ shows a file listing
 
 0 pass, 8 warn, 3 fail, 2 info
 ```
-The block is shortened by four lines. The outside view misses most of what matters, so go on with the inside list.
+The block is shortened by four lines and the fix list. The outside view misses most of what matters, so go on with the inside list.
 
 ## Check from inside
 With WP-CLI.
