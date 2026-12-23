@@ -6,6 +6,7 @@ node_modules/
 __pycache__/
 .DS_Store
 STATUS.md
+GITHUB-APPLY.md
 OWNER-*.md
 
 # Temporary and planning files (owner rule 2026-12-14)
