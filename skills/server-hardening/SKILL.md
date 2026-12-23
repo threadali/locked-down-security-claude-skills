@@ -60,7 +60,7 @@ Take a snapshot. Keep one SSH session open while you change SSH or the firewall,
 12. **Remove what is unused.** Old sites, test folders, unused services and accounts.
 
 ## Web server snippets
-Nginx.
+Nginx, inside the `server` block.
 ```nginx
 server_tokens off;
 autoindex off;
@@ -71,16 +71,16 @@ location ~* ^/(composer\.(json|lock)|package(-lock)?\.json|yarn\.lock|Dockerfile
 location ~* ^/(uploads|files)/.*\.(php|phtml|phar|pl|py|cgi)$ { deny all; }
 
 client_max_body_size 10m;
-limit_req_zone $binary_remote_addr zone=login:10m rate=5r/m;
 ```
+Login rate limits are set up in `rate-limiting-and-bot-protection`.
+
 Apache.
 ```apache
 ServerTokens Prod
 ServerSignature Off
 Options -Indexes
-<FilesMatch "^\.(?!well-known)">
-    Require all denied
-</FilesMatch>
+# matches the whole path, so files inside .git are covered too
+RedirectMatch 404 "/\.(?!well-known)"
 <FilesMatch "\.(sql|bak|old|orig|save|swp|zip|tar|gz|log|ini|env|sh)$">
     Require all denied
 </FilesMatch>
