@@ -9,7 +9,7 @@ metadata:
 
 The cheapest moment to fix a security problem is the day before launch. This is the list to run then. Each line has a check you can do in a minute and a clear pass.
 
-**Source.** The go live gate the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs before any client site is switched over.
+**Source.** The go live gate Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs before any client site is switched over.
 
 ## Before you start (restate in four lines)
 1. What is launching and on which domain.

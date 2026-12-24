@@ -9,7 +9,7 @@ metadata:
 
 Most security reports are written for the person who wrote them. This one is written for the person who has to decide what gets fixed and paid for.
 
-**Source.** The report format the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sends to clients after a security check. Verdict first, plain words, one page before any detail.
+**Source.** The report format Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sends to clients after a security check. Verdict first, plain words, one page before any detail.
 
 ## Before you start (restate in four lines)
 1. Who reads it and what they must decide.

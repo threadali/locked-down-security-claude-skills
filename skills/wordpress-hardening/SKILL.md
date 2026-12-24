@@ -9,7 +9,7 @@ metadata:
 
 WordPress core is rarely the way in. Sites are hacked through an old plugin, a weak or reused admin password, or a nulled theme. So the order is updates, accounts, then everything else.
 
-**Source.** The hardening pass the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on every WordPress site we take over. We clean up enough hacked ones to know which steps matter.
+**Source.** The hardening pass Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on every WordPress site we take over. We clean up enough hacked ones to know which steps matter.
 
 ## Before you start (restate in four lines)
 1. The site, the host and the kind of hosting. Shared, managed WordPress, own server.

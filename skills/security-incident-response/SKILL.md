@@ -9,7 +9,7 @@ metadata:
 
 In the first hour of a break in, people do two things that make it worse. They delete the evidence while cleaning, and they change passwords one by one while the attacker still has another way in. This skill sets the order. Contain, preserve, understand, remove, recover, tell, learn.
 
-**Source.** The incident routine of the Rank Arrow team ([rankarrow.com](https://rankarrow.com)), written after handling hacked client sites and leaked keys.
+**Source.** The incident routine of Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)), written after handling hacked client sites and leaked keys.
 
 ## Before you start (restate in four lines)
 1. What was seen, by whom, and when.

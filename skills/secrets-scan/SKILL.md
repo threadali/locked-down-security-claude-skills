@@ -9,7 +9,7 @@ metadata:
 
 A key in a repository is a key shared with everyone who can ever read that repository, and with every bot that scrapes public code within minutes of a push. This skill finds them, and then does the cleanup in the one order that works. Rotate first, remove second.
 
-**Source.** The secret check the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs before any repository is shared, handed over or made public.
+**Source.** The secret check Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs before any repository is shared, handed over or made public.
 
 ## Before you start (restate in three lines)
 1. The folder to scan, and whether its git history is in scope.

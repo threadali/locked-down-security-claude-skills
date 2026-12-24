@@ -9,7 +9,7 @@ metadata:
 
 One hour before the build saves a rewrite after it. A threat model answers four questions. What are we building, what can go wrong, what will we do about it, and did we do it.
 
-**Source.** The design check the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs before building anything that holds logins, payments or personal data.
+**Source.** The design check Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs before building anything that holds logins, payments or personal data.
 
 ## Before you start (restate in four lines)
 1. The feature in one sentence, and who uses it.

@@ -9,7 +9,7 @@ metadata:
 
 Every injection is the same mistake. Data and commands were joined into one string, and an interpreter could not tell them apart. The fix is the same too. Keep them apart with an API that takes the data as data.
 
-**Source.** The patterns the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) searches for in every code review, with the replacement we use for each.
+**Source.** The patterns Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) searches for in every code review, with the replacement we use for each.
 
 ## Before you start (restate in three lines)
 1. The language, framework and database.

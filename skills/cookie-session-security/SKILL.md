@@ -9,7 +9,7 @@ metadata:
 
 After login, the session cookie is the user. Whoever holds it is logged in. This skill makes it hard to steal, useless if stolen late, and impossible to plant.
 
-**Source.** The session rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds into every app with a login.
+**Source.** The session rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds into every app with a login.
 
 ## Before you start (restate in three lines)
 1. How sessions work now. Server side session with an id cookie, or a signed token.

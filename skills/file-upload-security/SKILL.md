@@ -9,7 +9,7 @@ metadata:
 
 An upload form is the one place where a stranger puts a file on your server. If that file can be run, the server is theirs. If it can be opened by other users as a page, their sessions are.
 
-**Source.** The upload rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds into every form that takes a file, after cleaning up sites that had none.
+**Source.** The upload rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds into every form that takes a file, after cleaning up sites that had none.
 
 ## Before you start (restate in four lines)
 1. What users upload and why. Avatars, documents, spreadsheets for import, media.

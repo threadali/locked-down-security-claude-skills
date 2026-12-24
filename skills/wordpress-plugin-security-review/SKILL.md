@@ -9,7 +9,7 @@ metadata:
 
 Nearly every WordPress plugin hole is one of four missing lines. No capability check, no nonce, no `prepare`, no escaping. This review walks every door into the plugin and looks for those four.
 
-**Source.** The checklist the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) uses on our own plugins and on any plugin a client asks us to install.
+**Source.** The checklist Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) uses on our own plugins and on any plugin a client asks us to install.
 
 ## Before you start (restate in three lines)
 1. The plugin or theme, its version and where the code comes from.

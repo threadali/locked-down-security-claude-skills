@@ -9,7 +9,7 @@ metadata:
 
 Most servers are broken into through a door nobody remembered was open. An old password login, a database listening to the world, a backup in the web folder. This is the short list that closes them.
 
-**Source.** The first hour checklist the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on every server we set up or inherit.
+**Source.** The first hour checklist Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on every server we set up or inherit.
 
 ## Before you start (restate in four lines)
 1. The system and version, and who has access today.

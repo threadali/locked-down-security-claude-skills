@@ -9,7 +9,7 @@ metadata:
 
 An API has no screens to hide behind. Every field it returns and every id it accepts is in plain sight of anyone with the browser's network panel open. So the checks have to be on every single call.
 
-**Source.** The API review the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on client back ends, in the order the holes are usually found.
+**Source.** The API review Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on client back ends, in the order the holes are usually found.
 
 ## Before you start (restate in four lines)
 1. The style. REST, GraphQL or both, and whether a specification file exists.

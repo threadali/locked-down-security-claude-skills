@@ -9,7 +9,7 @@ metadata:
 
 HTTPS is the base everything else stands on. A login cookie, a security header or a payment form means nothing if the connection can be read or changed on the way.
 
-**Source.** The transport checklist the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on every site move and every launch.
+**Source.** The transport checklist Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on every site move and every launch.
 
 ## Before you start (restate in three lines)
 1. The host names in use, with and without `www`, and every subdomain.

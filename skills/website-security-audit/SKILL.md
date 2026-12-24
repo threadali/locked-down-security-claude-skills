@@ -9,7 +9,7 @@ metadata:
 
 A check of a live site from the outside, the way a stranger sees it. It finds the mistakes that get small sites hacked most often. A public backup, a readable `.env`, a login cookie any script can read, a server that trusts every origin.
 
-**Source.** The pre launch security pass the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on the sites we build and take over. Outside view first, ranked by what an attacker would use first.
+**Source.** The pre launch security pass Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on the sites we build and take over. Outside view first, ranked by what an attacker would use first.
 
 ## Step 0. Permission
 Run this only on a site the person owns or holds written permission to test. Ask if it is not clear, and write down who gave permission, for which domain and on which date. No permission means no requests at all, not even the header check. This skill sends ordinary GET requests at a polite rate. It never sends payloads, never tries a login and never guesses passwords or addresses beyond the fixed list in the script.

@@ -9,7 +9,7 @@ metadata:
 
 Most of the code in a project was written by strangers. A known hole in one of their packages is the cheapest attack there is, because the exploit is already published. The work is to find which alerts are real for this project and to upgrade in a way that survives the test run.
 
-**Source.** The monthly package check the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on the apps we maintain.
+**Source.** The monthly package check Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on the apps we maintain.
 
 ## Before you start (restate in four lines)
 1. The package managers in use and whether lock files are committed.

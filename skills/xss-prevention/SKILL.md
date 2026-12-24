@@ -9,7 +9,7 @@ metadata:
 
 Cross site scripting means text from one person runs as code in another person's browser, with that person's login. The cure is to encode output for the place it lands in. Every time, by default.
 
-**Source.** The output rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) checks on every template and component that shows user content.
+**Source.** The output rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) checks on every template and component that shows user content.
 
 ## Before you start (restate in three lines)
 1. How pages are built. Server templates, a front end framework, or both.

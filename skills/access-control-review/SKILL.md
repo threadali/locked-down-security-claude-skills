@@ -9,7 +9,7 @@ metadata:
 
 Broken access control is number one in the OWASP Top 10 because scanners cannot see it and one missing line causes it. The question at every endpoint is the same. This user is logged in, but may they do this, to this record?
 
-**Source.** The two account test the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on every client portal and app before launch.
+**Source.** The two account test Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on every client portal and app before launch.
 
 ## Before you start (restate in four lines)
 1. The roles. Visitor, customer, staff, admin, and any tenant or team structure.

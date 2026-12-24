@@ -9,7 +9,7 @@ metadata:
 
 A review that reports holes a person can use, with proof, and leaves style alone. The method is to follow data. Where it comes in, what touches it, where it can do damage.
 
-**Source.** How the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) reviews code before a client release. Entry points first, access control on every one, then the places where input becomes code.
+**Source.** How Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) reviews code before a client release. Entry points first, access control on every one, then the places where input becomes code.
 
 ## Before you start (restate in four lines)
 1. What is reviewed. The whole repository, one feature or a diff.

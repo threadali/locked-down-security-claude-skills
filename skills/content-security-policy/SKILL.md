@@ -9,7 +9,7 @@ metadata:
 
 A Content-Security-Policy tells the browser which scripts may run. Done well it turns most cross site scripting holes into nothing. Done badly it either breaks the site or protects nothing. The safe way is a list first, report only second, enforcement last.
 
-**Source.** The rollout the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) uses on client sites that are full of marketing tags and still need a real policy.
+**Source.** The rollout Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) uses on client sites that are full of marketing tags and still need a real policy.
 
 ## Before you start (restate in four lines)
 1. How pages are made. Server rendered, static files, or a single page app.

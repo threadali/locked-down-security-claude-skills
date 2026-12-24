@@ -9,7 +9,7 @@ metadata:
 
 A backup is only worth what its last restore proved. Most sites have a backup job. Few have ever restored from it, and fewer keep a copy the attacker cannot delete.
 
-**Source.** The backup setup the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) puts on client sites, shaped by the restores we have had to do.
+**Source.** The backup setup Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) puts on client sites, shaped by the restores we have had to do.
 
 ## Before you start (restate in four lines)
 1. What exists. Files, databases, uploads, config, mail, DNS records.

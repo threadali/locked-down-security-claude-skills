@@ -9,7 +9,7 @@ metadata:
 
 Account takeover rarely comes from a broken cipher. It comes from a reset link that never expires, a login that says which emails exist, a token nobody checks. This skill goes through each flow where an account can change hands.
 
-**Source.** The login review the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on every app before it takes real users.
+**Source.** The login review Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on every app before it takes real users.
 
 ## Before you start (restate in four lines)
 1. The flows that exist. Signup, login, logout, reset, email change, two factor, social login, API tokens.

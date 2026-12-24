@@ -9,7 +9,7 @@ metadata:
 
 Six response headers tell the browser to refuse the most common tricks. Each is one line of config. The work is knowing the right value and the one place to set it.
 
-**Source.** The header set the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) puts on every site we launch, and the order we roll it out in so nothing breaks.
+**Source.** The header set Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) puts on every site we launch, and the order we roll it out in so nothing breaks.
 
 ## Before you start (restate in three lines)
 1. Where headers can be set. Web server, CDN, host config file, framework or plugin.

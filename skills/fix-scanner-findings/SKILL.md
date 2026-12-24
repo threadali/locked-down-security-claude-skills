@@ -9,7 +9,7 @@ metadata:
 
 A scanner lists everything it can match. A hundred lines, six real problems. This skill finds the six, fixes them in the right order and writes down why the rest can wait or do not apply.
 
-**Source.** How the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) handles the scan reports clients forward to us with the words "is this bad".
+**Source.** How Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) handles the scan reports clients forward to us with the words "is this bad".
 
 ## Before you start (restate in four lines)
 1. Which tool made the report, when, and against which address or code.

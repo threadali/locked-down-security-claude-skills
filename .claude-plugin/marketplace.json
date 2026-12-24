@@ -5,7 +5,7 @@
     "url": "https://rankarrow.com"
   },
   "metadata": {
-    "description": "Claude security skills and agents by Rank Arrow"
+    "description": "Claude security skills and agents by Ali Sheikh"
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
         "name": "Ali Sheikh",
         "url": "https://rankarrow.com"
       },
-      "homepage": "https://github.com/threadali/locked-down-security-claude-skills",
+      "homepage": "https://github.com/threadali/claude-website-security",
       "license": "MIT",
       "category": "security",
       "keywords": [

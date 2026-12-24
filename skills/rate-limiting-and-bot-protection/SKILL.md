@@ -9,7 +9,7 @@ metadata:
 
 Anything a person does once and a script can do a million times needs a limit. Login, password reset, signup, search, checkout, any form that sends an email.
 
-**Source.** The limits the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sets on client sites after the first wave of fake signups or login attempts.
+**Source.** The limits Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sets on client sites after the first wave of fake signups or login attempts.
 
 ## Before you start (restate in four lines)
 1. What is being abused, and the evidence. Log lines, counts per hour, addresses.

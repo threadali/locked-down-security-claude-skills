@@ -9,7 +9,7 @@ metadata:
 
 A language model cannot reliably tell instructions from data. Anything it reads may steer it. A user message, a web page, a PDF, an email, a tool result. So the security question is never "will the model behave". It is "what can happen if it does not".
 
-**Source.** The review the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on the AI features and agents we build for our own tools and for clients.
+**Source.** The review Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on the AI features and agents we build for our own tools and for clients.
 
 ## Before you start (restate in four lines)
 1. What the feature does and which model calls are involved.

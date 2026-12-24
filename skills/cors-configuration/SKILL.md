@@ -9,7 +9,7 @@ metadata:
 
 CORS is not a protection you add. Browsers already stop one site from reading another's responses. CORS is how a server opens that door for chosen sites. The security mistake is opening it for everyone to make an error go away.
 
-**Source.** How the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sets up APIs that are called from a front end on another host.
+**Source.** How Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sets up APIs that are called from a front end on another host.
 
 ## Before you start (restate in three lines)
 1. The origin of the page making the call and the origin of the API. Scheme, host and port each count.
